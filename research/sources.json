@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名・NAPを別途確認。CSVは電話・店名一致で照合済み",
+    "csvName": "トラットリア ラ ヴォーチェ",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-15:00, 17:00-23:00",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "12:00-15:00, 17:00-23:00",
+      "木曜日の営業時間": "12:00-15:00, 17:00-23:00",
+      "金曜日の営業時間": "12:00-15:00, 17:00-23:00",
+      "土曜日の営業時間": "12:00-15:00, 17:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=2471642500702916634",
+    "method": "Google Maps public name and NAP directly verified in browser"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=2471642500702916634",
+    "https://www.lavoce-kyoto.com/trattoria/",
+    "https://www.instagram.com/trattorialavoce/",
+    "https://www.tablecheck.com/shops/lavoce-kyoto-trattoria/reserve"
+  ],
+  "photoSource": {
+    "folder": "1woXG9AaTQMxv3nXKeydYvHWijynkUCHd",
+    "hero": {
+      "driveId": "1HYeomaknbYYEEpzFs3yU1pH8W9UNYqkj",
+      "title": "E979394A-5A5D-4B55-8D4D-CB02BFC4C990.jpeg",
+      "width": 1280,
+      "height": 1280
+    },
+    "detail": {
+      "driveId": "10bI2hKDigNXwsIJnNUNj3lLNC7IQWxsl",
+      "title": "LINE_ALBUM_ラヴォーチェェ_260522_6.jpg",
+      "width": 1108,
+      "height": 1477
+    }
+  },
+  "omissions": [
+    "公式上部のお知らせは『平日日替わりランチ』、下部は『平日ピッツァのみ』と食い違うためランチ品目を固定しない。",
+    "公式サイトは火曜ランチありだがGoogle CSVは火曜夜のみ。Google通常時間を優先。TableCheck冒頭2時間・コース注意2.5時間で差があるため滞在時間はプラン確認。個室条件が公式/予約で不一致なので確約しない。",
+    "通常営業時間はGoogle CSVを優先し日英で統一。祝日・臨時変更は来店前に予約先で確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
